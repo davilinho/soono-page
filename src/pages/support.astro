@@ -1,0 +1,16 @@
+---
+import BaseLayout from "~/layouts/BaseLayout.astro";
+import Header from "~/components/Header.astro";
+import Footer from "~/components/Footer.astro";
+import SupportPage from "~/components/SupportPage.astro";
+import { getSupport } from "~/content/support";
+import { DEFAULT_LOCALE } from "~/i18n";
+
+const locale = DEFAULT_LOCALE;
+const s = getSupport(locale);
+---
+<BaseLayout title={`${s.title} — Soono`} description={s.intro} lang={locale}>
+  <Header locale={locale} />
+  <SupportPage locale={locale} />
+  <Footer locale={locale} />
+</BaseLayout>

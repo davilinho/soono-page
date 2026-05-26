@@ -1,0 +1,52 @@
+---
+import Container from "~/components/Container.astro";
+import Section from "~/components/Section.astro";
+import { getPrivacy } from "~/content/privacy";
+import type { Locale } from "~/i18n";
+
+export interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const p = getPrivacy(locale);
+---
+<Section>
+  <Container class="max-w-3xl">
+    <header class="mb-12">
+      <p class="text-sm uppercase tracking-wider text-accent-600 font-semibold">Soono</p>
+      <h1 class="mt-2 text-4xl md:text-5xl font-bold tracking-tight text-[var(--fg)]">{p.title}</h1>
+      <p class="mt-4 text-sm" style="color: var(--muted)">{p.updated}: <time datetime={p.effective}>{p.effective}</time></p>
+    </header>
+
+    <div class="prose-soono space-y-10 leading-relaxed" style="color: var(--fg)">
+      <p class="text-lg" style="color: var(--muted)">{p.intro}</p>
+
+      {p.sections.map((section) => (
+        <section>
+          <h2 class="text-2xl font-semibold tracking-tight mb-4">{section.heading}</h2>
+          {section.paragraphs.map((para) => (
+            <p class="mb-3" style="color: var(--muted)">{para}</p>
+          ))}
+          {section.list && (
+            <ul class="mt-3 space-y-2 pl-5 list-disc marker:text-accent-500" style="color: var(--muted)">
+              {section.list.map((item) => (
+                <li>{item}</li>
+              ))}
+            </ul>
+          )}
+        </section>
+      ))}
+
+      <section class="rounded-2xl border border-[var(--border)] p-6" style="background: var(--surface)">
+        <h2 class="text-2xl font-semibold tracking-tight mb-3">{p.contact.heading}</h2>
+        <p class="mb-3" style="color: var(--muted)">{p.contact.body}</p>
+        <a
+          href={`mailto:${p.contact.email}?subject=Soono%20%E2%80%94%20Privacy`}
+          class="inline-flex items-center gap-2 text-accent-600 font-medium hover:text-accent-700 transition-colors"
+        >
+          {p.contact.email}
+        </a>
+      </section>
+    </div>
+  </Container>
+</Section>

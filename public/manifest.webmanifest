@@ -1,0 +1,14 @@
+{
+  "name": "Soono",
+  "short_name": "Soono",
+  "description": "Cuentas atrás bonitas para los momentos que importan.",
+  "start_url": "/soono-page/",
+  "scope": "/soono-page/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#5F27CD",
+  "icons": [
+    { "src": "assets/logo/soono-icon.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any" },
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

@@ -1,0 +1,16 @@
+---
+import BaseLayout from "~/layouts/BaseLayout.astro";
+import Header from "~/components/Header.astro";
+import Footer from "~/components/Footer.astro";
+import PrivacyPage from "~/components/PrivacyPage.astro";
+import { getPrivacy } from "~/content/privacy";
+import { DEFAULT_LOCALE } from "~/i18n";
+
+const locale = DEFAULT_LOCALE;
+const p = getPrivacy(locale);
+---
+<BaseLayout title={`${p.title} — Soono`} description={p.intro} lang={locale}>
+  <Header locale={locale} />
+  <PrivacyPage locale={locale} />
+  <Footer locale={locale} />
+</BaseLayout>

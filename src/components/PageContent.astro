@@ -1,0 +1,20 @@
+---
+import Hero from "~/components/sections/Hero.astro";
+import Features from "~/components/sections/Features.astro";
+import Gallery from "~/components/sections/Gallery.astro";
+import VideoDemo from "~/components/sections/VideoDemo.astro";
+import Faq from "~/components/sections/Faq.astro";
+import type { Locale } from "~/i18n";
+
+export interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+---
+<main id="top">
+  <Hero locale={locale} />
+  <Features locale={locale} />
+  <Gallery locale={locale} />
+  <VideoDemo locale={locale} />
+  <Faq locale={locale} />
+</main>

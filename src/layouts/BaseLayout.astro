@@ -1,0 +1,87 @@
+---
+import "~/styles/global.css";
+import { LOCALES, DEFAULT_LOCALE, localizedHref, type Locale } from "~/i18n";
+
+export interface Props {
+  title: string;
+  description: string;
+  lang?: string;
+  ogImage?: string;
+  canonical?: string;
+}
+
+const {
+  title,
+  description,
+  lang = "es",
+  ogImage = "og/og-default.png",
+  canonical
+} = Astro.props;
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const ogImageUrl = new URL(`${base}/${ogImage}`, Astro.site).toString();
+const canonicalUrl = canonical ?? new URL(Astro.url.pathname, Astro.site).toString();
+
+const APP_STORE = "https://apps.apple.com/us/app/soono/id6770985941";
+const PLAY_STORE = "https://play.google.com/store/apps/details?id=com.soono.android";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  name: "Soono",
+  operatingSystem: "iOS, iPadOS, watchOS, Android",
+  applicationCategory: "LifestyleApplication",
+  description,
+  url: canonicalUrl,
+  inLanguage: lang,
+  offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+  downloadUrl: [APP_STORE, PLAY_STORE]
+};
+
+const hreflangEntries = LOCALES.map((locale: Locale) => ({
+  locale,
+  href: new URL(localizedHref(locale, "/"), Astro.site).toString()
+}));
+const defaultHref = new URL(localizedHref(DEFAULT_LOCALE, "/"), Astro.site).toString();
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="UTF-8" />
+    {hreflangEntries.map((entry) => (
+      <link rel="alternate" hreflang={entry.locale} href={entry.href} />
+    ))}
+    <link rel="alternate" hreflang="x-default" href={defaultHref} />
+
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#5F27CD" />
+    <meta name="color-scheme" content="light dark" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+
+    <link rel="icon" type="image/png" href={`${base}/assets/logo/soono-icon.png`} />
+    <link rel="apple-touch-icon" href={`${base}/apple-touch-icon.png`} />
+    <link rel="manifest" href={`${base}/manifest.webmanifest`} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:locale" content={lang.replace("-", "_")} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <slot name="head" />
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <slot />
+  </body>
+</html>

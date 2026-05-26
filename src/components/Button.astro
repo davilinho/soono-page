@@ -1,0 +1,23 @@
+---
+export interface Props {
+  href: string;
+  variant?: "primary" | "ghost";
+  external?: boolean;
+  class?: string;
+}
+const { href, variant = "primary", external = false, class: className = "" } = Astro.props;
+
+const base =
+  "inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-semibold text-base transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-400 focus-visible:ring-offset-2";
+
+const variantClass =
+  variant === "primary"
+    ? "bg-accent-500 text-white shadow-[var(--shadow-soft)] hover:bg-accent-600 hover:-translate-y-0.5 hover:shadow-[var(--shadow-card)]"
+    : "border border-[var(--border)] text-[var(--fg)] hover:border-accent-300 hover:text-accent-600";
+
+const rel = external ? "noopener noreferrer" : undefined;
+const target = external ? "_blank" : undefined;
+---
+<a href={href} class:list={[base, variantClass, className]} rel={rel} target={target}>
+  <slot />
+</a>

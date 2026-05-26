@@ -1,0 +1,27 @@
+---
+import Container from "~/components/Container.astro";
+import { getTranslation, localizedHref, type Locale } from "~/i18n";
+
+export interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const t = getTranslation(locale);
+const year = new Date().getFullYear();
+const privacyHref = localizedHref(locale, "/privacy/");
+const supportHref = localizedHref(locale, "/support/");
+---
+<footer class="mt-auto border-t border-[var(--border)] py-12 text-sm" style="color: var(--muted)">
+  <Container class="flex flex-col md:flex-row items-center justify-between gap-6">
+    <div class="text-center md:text-left">
+      <p class="font-semibold text-[var(--fg)]">Soono</p>
+      <p>{t.footer.tagline}</p>
+    </div>
+    <nav class="flex items-center gap-6">
+      <a href={privacyHref} class="hover:text-accent-600 transition-colors">{t.footer.privacy}</a>
+      <a href={supportHref} class="hover:text-accent-600 transition-colors">{t.footer.support}</a>
+      <a href="https://github.com/davilinho" target="_blank" rel="noopener noreferrer" class="hover:text-accent-600 transition-colors">GitHub</a>
+    </nav>
+    <p>© {year} Soono. {t.footer.rights}</p>
+  </Container>
+</footer>

@@ -1,0 +1,94 @@
+{
+  "common": {
+    "download": "Descarregar",
+    "language": "Idioma"
+  },
+  "meta": {
+    "title": "Soono — Compte enrere bonics per a iOS, Android i Apple Watch",
+    "description": "Soono t'ajuda a comptar els dies, hores i minuts fins als moments que importen. Widgets, Live Activities i suport per a Apple Watch."
+  },
+  "nav": {
+    "features": "Funcions",
+    "gallery": "Galeria",
+    "video": "Vídeo",
+    "faq": "FAQ",
+    "support": "Suport"
+  },
+  "hero": {
+    "eyebrow": "Compte enrere bonics",
+    "titleA": "Compte enrere",
+    "titleAccent": "bonics",
+    "titleB": "per al que importa.",
+    "subtitle": "Soono t'acompanya fins a aquell viatge, aniversari o entrega. Amb widgets, Live Activities i suport per a Apple Watch."
+  },
+  "features": {
+    "title": "Dissenyada per als moments importants",
+    "subtitle": "Tot el que necessites per no perdre de vista el que ve.",
+    "items": {
+      "countdowns": {
+        "title": "Compte enrere personalitzables",
+        "body": "Colors, emojis i dates exactes. Cada countdown al teu estil."
+      },
+      "widgets": {
+        "title": "Widgets i Live Activities",
+        "body": "Porta'ls a la pantalla d'inici, bloqueig i Dynamic Island."
+      },
+      "watch": {
+        "title": "Apple Watch i complications",
+        "body": "Mira els dies que falten des del canell amb una ullada."
+      },
+      "pro": {
+        "title": "Soono Pro",
+        "body": "Paletes exclusives, countdowns il·limitats i temes premium."
+      }
+    }
+  },
+  "gallery": {
+    "title": "Així es veu Soono",
+    "subtitle": "Captures reals de l'app a iOS i Android.",
+    "ios": "iOS",
+    "android": "Android"
+  },
+  "video": {
+    "title": "L'app en moviment",
+    "subtitle": "Una mirada ràpida a l'experiència Soono."
+  },
+  "faq": {
+    "title": "Preguntes freqüents",
+    "items": [
+      {
+        "q": "Soono és gratuït?",
+        "a": "Sí. Pots crear comptes enrere sense cost. Soono Pro desbloqueja paletes, temes i opcions avançades."
+      },
+      {
+        "q": "A quines plataformes funciona?",
+        "a": "iOS i iPadOS, Apple Watch i Android. Aviat compatible amb widgets a totes les plataformes."
+      },
+      {
+        "q": "Les meves dades estan segures?",
+        "a": "Sí. Els teus countdowns es guarden localment i opcionalment se sincronitzen amb iCloud a iOS."
+      }
+    ]
+  },
+  "support": {
+    "title": "Necessites ajuda?",
+    "body": "Escriu-nos i et respondrem com més aviat millor.",
+    "cta": "Enviar email"
+  },
+  "footer": {
+    "tagline": "Compte enrere bonics per als moments que importen.",
+    "privacy": "Privacitat",
+    "support": "Suport",
+    "rights": "Tots els drets reservats."
+  },
+  "stores": {
+    "apple": {
+      "line1": "Descarregar a l'",
+      "line2": "App Store"
+    },
+    "google": {
+      "line1": "Disponible a",
+      "line2": "Google Play"
+    }
+  }
+}

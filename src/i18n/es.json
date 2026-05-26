@@ -1,0 +1,94 @@
+{
+  "common": {
+    "download": "Descargar",
+    "language": "Idioma"
+  },
+  "meta": {
+    "title": "Soono — Cuentas atrás bonitas para iOS, Android y Apple Watch",
+    "description": "Soono te ayuda a contar los días, horas y minutos hasta los momentos que importan. Widgets, Live Activities y soporte para Apple Watch."
+  },
+  "nav": {
+    "features": "Funciones",
+    "gallery": "Galería",
+    "video": "Vídeo",
+    "faq": "FAQ",
+    "support": "Soporte"
+  },
+  "hero": {
+    "eyebrow": "Cuentas atrás bonitas",
+    "titleA": "Cuentas atrás",
+    "titleAccent": "bonitas",
+    "titleB": "para lo que importa.",
+    "subtitle": "Soono te acompaña hasta ese viaje, cumpleaños o entrega. Con widgets, Live Activities y soporte para Apple Watch."
+  },
+  "features": {
+    "title": "Diseñada para los momentos importantes",
+    "subtitle": "Todo lo que necesitas para no perder de vista lo que viene.",
+    "items": {
+      "countdowns": {
+        "title": "Cuentas atrás personalizables",
+        "body": "Colores, emojis y fechas exactas. Cada countdown a tu estilo."
+      },
+      "widgets": {
+        "title": "Widgets y Live Activities",
+        "body": "Llévalos a la pantalla de inicio, bloqueo y Dynamic Island."
+      },
+      "watch": {
+        "title": "Apple Watch y complications",
+        "body": "Mira los días que faltan desde tu muñeca con un vistazo."
+      },
+      "pro": {
+        "title": "Soono Pro",
+        "body": "Paletas exclusivas, countdowns ilimitados y temas premium."
+      }
+    }
+  },
+  "gallery": {
+    "title": "Así se ve Soono",
+    "subtitle": "Capturas reales de la app en iOS y Android.",
+    "ios": "iOS",
+    "android": "Android"
+  },
+  "video": {
+    "title": "La app en movimiento",
+    "subtitle": "Un vistazo rápido a la experiencia Soono."
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "q": "¿Soono es gratis?",
+        "a": "Sí. Puedes crear cuentas atrás sin coste. Soono Pro desbloquea paletas, temas y opciones avanzadas."
+      },
+      {
+        "q": "¿En qué plataformas funciona?",
+        "a": "iOS y iPadOS, Apple Watch y Android. Pronto compatible con widgets en todas las plataformas."
+      },
+      {
+        "q": "¿Mis datos están seguros?",
+        "a": "Sí. Tus countdowns se guardan localmente y opcionalmente se sincronizan con iCloud en iOS."
+      }
+    ]
+  },
+  "support": {
+    "title": "¿Necesitas ayuda?",
+    "body": "Escríbenos y te respondemos lo antes posible.",
+    "cta": "Enviar email"
+  },
+  "footer": {
+    "tagline": "Cuentas atrás bonitas para los momentos que importan.",
+    "privacy": "Privacidad",
+    "support": "Soporte",
+    "rights": "Todos los derechos reservados."
+  },
+  "stores": {
+    "apple": {
+      "line1": "Descargar en el",
+      "line2": "App Store"
+    },
+    "google": {
+      "line1": "Disponible en",
+      "line2": "Google Play"
+    }
+  }
+}

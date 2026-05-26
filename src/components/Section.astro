@@ -1,0 +1,18 @@
+---
+export interface Props {
+  id?: string;
+  class?: string;
+  tone?: "default" | "surface" | "accent";
+}
+const { id, class: className = "", tone = "default" } = Astro.props;
+
+const toneClass =
+  tone === "surface"
+    ? "bg-[var(--surface)]"
+    : tone === "accent"
+      ? "bg-accent-500 text-white"
+      : "";
+---
+<section id={id} class:list={["py-20 sm:py-28", toneClass, className]}>
+  <slot />
+</section>

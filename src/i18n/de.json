@@ -1,0 +1,94 @@
+{
+  "common": {
+    "download": "Laden",
+    "language": "Sprache"
+  },
+  "meta": {
+    "title": "Soono — Schöne Countdowns für iOS, Android und Apple Watch",
+    "description": "Soono hilft dir, die Tage, Stunden und Minuten bis zu den wichtigen Momenten zu zählen. Widgets, Live Activities und Apple Watch."
+  },
+  "nav": {
+    "features": "Funktionen",
+    "gallery": "Galerie",
+    "video": "Video",
+    "faq": "FAQ",
+    "support": "Hilfe"
+  },
+  "hero": {
+    "eyebrow": "Schöne Countdowns",
+    "titleA": "Schöne Countdowns",
+    "titleAccent": "für das,",
+    "titleB": "was zählt.",
+    "subtitle": "Soono begleitet dich bis zur Reise, zum Geburtstag oder zum Deadline-Tag. Mit Widgets, Live Activities und Apple Watch."
+  },
+  "features": {
+    "title": "Für die Momente, die zählen",
+    "subtitle": "Alles, was du brauchst, um nichts aus den Augen zu verlieren.",
+    "items": {
+      "countdowns": {
+        "title": "Anpassbare Countdowns",
+        "body": "Farben, Emojis und exakte Daten. Jeder Countdown ganz dein Stil."
+      },
+      "widgets": {
+        "title": "Widgets & Live Activities",
+        "body": "Auf Home Screen, Lock Screen und Dynamic Island."
+      },
+      "watch": {
+        "title": "Apple Watch & Complications",
+        "body": "Sieh die verbleibenden Tage direkt am Handgelenk."
+      },
+      "pro": {
+        "title": "Soono Pro",
+        "body": "Exklusive Paletten, unbegrenzte Countdowns und Premium-Themes."
+      }
+    }
+  },
+  "gallery": {
+    "title": "So sieht Soono aus",
+    "subtitle": "Echte Screenshots aus iOS und Android.",
+    "ios": "iOS",
+    "android": "Android"
+  },
+  "video": {
+    "title": "Die App in Bewegung",
+    "subtitle": "Ein kurzer Blick auf das Soono-Erlebnis."
+  },
+  "faq": {
+    "title": "Häufige Fragen",
+    "items": [
+      {
+        "q": "Ist Soono kostenlos?",
+        "a": "Ja. Du kannst Countdowns kostenlos erstellen. Soono Pro schaltet Paletten, Themes und erweiterte Optionen frei."
+      },
+      {
+        "q": "Welche Plattformen werden unterstützt?",
+        "a": "iOS und iPadOS, Apple Watch und Android. Widgets kommen auf alle Plattformen."
+      },
+      {
+        "q": "Sind meine Daten sicher?",
+        "a": "Ja. Deine Countdowns werden lokal gespeichert und auf Wunsch über iCloud auf iOS synchronisiert."
+      }
+    ]
+  },
+  "support": {
+    "title": "Brauchst du Hilfe?",
+    "body": "Schreib uns und wir melden uns schnellstmöglich.",
+    "cta": "E-Mail senden"
+  },
+  "footer": {
+    "tagline": "Schöne Countdowns für die Momente, die zählen.",
+    "privacy": "Datenschutz",
+    "support": "Hilfe",
+    "rights": "Alle Rechte vorbehalten."
+  },
+  "stores": {
+    "apple": {
+      "line1": "Laden im",
+      "line2": "App Store"
+    },
+    "google": {
+      "line1": "Jetzt bei",
+      "line2": "Google Play"
+    }
+  }
+}

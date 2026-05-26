@@ -1,0 +1,62 @@
+---
+import Container from "~/components/Container.astro";
+import Section from "~/components/Section.astro";
+import StoreBadge from "~/components/StoreBadge.astro";
+import { getTranslation, type Locale } from "~/i18n";
+
+export interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const t = getTranslation(locale);
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+
+const APP_STORE = "https://apps.apple.com/us/app/soono/id6770985941";
+const PLAY_STORE = "https://play.google.com/store/apps/details?id=com.soono.android";
+
+const heroImage = `${base}/assets/screenshots/hero.png`;
+---
+<Section class="!pt-16 !pb-12 sm:!pt-24 relative overflow-hidden">
+  <div
+    aria-hidden="true"
+    class="pointer-events-none absolute inset-0 -z-10 opacity-60"
+    style="background: radial-gradient(60% 50% at 50% 0%, color-mix(in oklab, var(--color-accent) 22%, transparent), transparent 70%);"
+  ></div>
+
+  <Container>
+    <div class="grid items-center gap-12 lg:grid-cols-[1.1fr_1fr]">
+      <div class="text-center lg:text-left space-y-7">
+        <p class="inline-flex items-center gap-2 rounded-full border border-[var(--border)] bg-[var(--bg)] px-3 py-1 text-xs font-medium" style="color: var(--muted)">
+          ✨ {t.hero.eyebrow}
+        </p>
+        <h1 class="text-5xl sm:text-6xl font-bold tracking-tight leading-[1.05]">
+          {t.hero.titleA} <span class="text-accent-500">{t.hero.titleAccent}</span><br />
+          {t.hero.titleB}
+        </h1>
+        <p class="mx-auto lg:mx-0 max-w-xl text-lg" style="color: var(--muted)">
+          {t.hero.subtitle}
+        </p>
+        <div id="download" class="scroll-mt-28 flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+          <StoreBadge store="apple" href={APP_STORE} locale={locale} />
+          <StoreBadge store="google" href={PLAY_STORE} locale={locale} />
+        </div>
+      </div>
+
+      <div class="relative mx-auto w-full max-w-sm">
+        <div
+          aria-hidden="true"
+          class="absolute inset-0 -z-10 blur-3xl opacity-40"
+          style="background: radial-gradient(closest-side, var(--color-accent-300), transparent);"
+        ></div>
+        <div class="aspect-[9/19] rounded-[2.5rem] border-[10px] border-black bg-[var(--surface)] shadow-[var(--shadow-card)] overflow-hidden">
+          <img
+            src={heroImage}
+            alt="Soono"
+            class="h-full w-full object-cover"
+            onerror="this.style.display='none'; this.parentElement.classList.add('flex','items-center','justify-center','text-xs','opacity-60'); this.parentElement.innerHTML += '<span>Hero pendiente</span>';"
+          />
+        </div>
+      </div>
+    </div>
+  </Container>
+</Section>

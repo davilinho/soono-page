@@ -1,0 +1,94 @@
+{
+  "common": {
+    "download": "Scarica",
+    "language": "Lingua"
+  },
+  "meta": {
+    "title": "Soono — Conti alla rovescia eleganti per iOS, Android e Apple Watch",
+    "description": "Soono ti aiuta a contare i giorni, le ore e i minuti che ti separano dai momenti importanti. Widget, Live Activity e supporto Apple Watch."
+  },
+  "nav": {
+    "features": "Funzioni",
+    "gallery": "Galleria",
+    "video": "Video",
+    "faq": "FAQ",
+    "support": "Supporto"
+  },
+  "hero": {
+    "eyebrow": "Conti alla rovescia eleganti",
+    "titleA": "Conti alla rovescia",
+    "titleAccent": "eleganti",
+    "titleB": "per ciò che conta.",
+    "subtitle": "Soono ti accompagna fino a quel viaggio, compleanno o consegna. Con widget, Live Activity e supporto Apple Watch."
+  },
+  "features": {
+    "title": "Pensata per i momenti che contano",
+    "subtitle": "Tutto ciò che ti serve per non perdere di vista ciò che arriva.",
+    "items": {
+      "countdowns": {
+        "title": "Conti alla rovescia personalizzabili",
+        "body": "Colori, emoji e date precise. Ogni countdown a modo tuo."
+      },
+      "widgets": {
+        "title": "Widget e Live Activity",
+        "body": "Portali nella Home, nella Lock Screen e nella Dynamic Island."
+      },
+      "watch": {
+        "title": "Apple Watch e complication",
+        "body": "Guarda i giorni che mancano dal polso, con un'occhiata."
+      },
+      "pro": {
+        "title": "Soono Pro",
+        "body": "Palette esclusive, countdown illimitati e temi premium."
+      }
+    }
+  },
+  "gallery": {
+    "title": "Ecco Soono",
+    "subtitle": "Screenshot reali dell'app su iOS e Android.",
+    "ios": "iOS",
+    "android": "Android"
+  },
+  "video": {
+    "title": "L'app in movimento",
+    "subtitle": "Uno sguardo rapido all'esperienza Soono."
+  },
+  "faq": {
+    "title": "Domande frequenti",
+    "items": [
+      {
+        "q": "Soono è gratis?",
+        "a": "Sì. Puoi creare countdown senza costi. Soono Pro sblocca palette, temi e opzioni avanzate."
+      },
+      {
+        "q": "Su quali piattaforme funziona?",
+        "a": "iOS e iPadOS, Apple Watch e Android. Presto widget su tutte le piattaforme."
+      },
+      {
+        "q": "I miei dati sono al sicuro?",
+        "a": "Sì. I tuoi countdown sono salvati in locale e opzionalmente sincronizzati con iCloud su iOS."
+      }
+    ]
+  },
+  "support": {
+    "title": "Hai bisogno di aiuto?",
+    "body": "Scrivici e ti risponderemo il prima possibile.",
+    "cta": "Invia email"
+  },
+  "footer": {
+    "tagline": "Conti alla rovescia eleganti per i momenti che contano.",
+    "privacy": "Privacy",
+    "support": "Supporto",
+    "rights": "Tutti i diritti riservati."
+  },
+  "stores": {
+    "apple": {
+      "line1": "Scarica su",
+      "line2": "App Store"
+    },
+    "google": {
+      "line1": "Disponibile su",
+      "line2": "Google Play"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://davilinho.github.io/soono-page/sitemap-index.xml

@@ -1,0 +1,22 @@
+---
+import BaseLayout from "~/layouts/BaseLayout.astro";
+import Header from "~/components/Header.astro";
+import Footer from "~/components/Footer.astro";
+import PrivacyPage from "~/components/PrivacyPage.astro";
+import { getPrivacy } from "~/content/privacy";
+import { LOCALES, DEFAULT_LOCALE, type Locale } from "~/i18n";
+
+export function getStaticPaths() {
+  return LOCALES.filter((l) => l !== DEFAULT_LOCALE).map((locale) => ({
+    params: { locale }
+  }));
+}
+
+const { locale } = Astro.params as { locale: Locale };
+const p = getPrivacy(locale);
+---
+<BaseLayout title={`${p.title} — Soono`} description={p.intro} lang={locale}>
+  <Header locale={locale} />
+  <PrivacyPage locale={locale} />
+  <Footer locale={locale} />
+</BaseLayout>

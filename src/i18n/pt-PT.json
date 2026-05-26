@@ -1,0 +1,94 @@
+{
+  "common": {
+    "download": "Descarregar",
+    "language": "Idioma"
+  },
+  "meta": {
+    "title": "Soono — Contagens decrescentes bonitas para iOS, Android e Apple Watch",
+    "description": "O Soono ajuda-te a contar os dias, horas e minutos até aos momentos que importam. Widgets, Live Activities e suporte para Apple Watch."
+  },
+  "nav": {
+    "features": "Funcionalidades",
+    "gallery": "Galeria",
+    "video": "Vídeo",
+    "faq": "FAQ",
+    "support": "Suporte"
+  },
+  "hero": {
+    "eyebrow": "Contagens bonitas",
+    "titleA": "Contagens decrescentes",
+    "titleAccent": "bonitas",
+    "titleB": "para o que importa.",
+    "subtitle": "O Soono acompanha-te até essa viagem, aniversário ou entrega. Com widgets, Live Activities e suporte para Apple Watch."
+  },
+  "features": {
+    "title": "Desenhada para os momentos importantes",
+    "subtitle": "Tudo o que precisas para não perderes de vista o que aí vem.",
+    "items": {
+      "countdowns": {
+        "title": "Contagens personalizáveis",
+        "body": "Cores, emojis e datas exatas. Cada contagem ao teu estilo."
+      },
+      "widgets": {
+        "title": "Widgets e Live Activities",
+        "body": "Leva-os para o ecrã principal, de bloqueio e Dynamic Island."
+      },
+      "watch": {
+        "title": "Apple Watch e complications",
+        "body": "Vê os dias que faltam a partir do pulso, num relance."
+      },
+      "pro": {
+        "title": "Soono Pro",
+        "body": "Paletas exclusivas, contagens ilimitadas e temas premium."
+      }
+    }
+  },
+  "gallery": {
+    "title": "Assim é o Soono",
+    "subtitle": "Capturas reais da app em iOS e Android.",
+    "ios": "iOS",
+    "android": "Android"
+  },
+  "video": {
+    "title": "A app em movimento",
+    "subtitle": "Um olhar rápido sobre a experiência Soono."
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "q": "O Soono é gratuito?",
+        "a": "Sim. Podes criar contagens sem custo. O Soono Pro desbloqueia paletas, temas e opções avançadas."
+      },
+      {
+        "q": "Em que plataformas funciona?",
+        "a": "iOS e iPadOS, Apple Watch e Android. Em breve com widgets em todas as plataformas."
+      },
+      {
+        "q": "Os meus dados estão seguros?",
+        "a": "Sim. As tuas contagens são guardadas localmente e, opcionalmente, sincronizadas com o iCloud no iOS."
+      }
+    ]
+  },
+  "support": {
+    "title": "Precisas de ajuda?",
+    "body": "Envia-nos um email e respondemos assim que possível.",
+    "cta": "Enviar email"
+  },
+  "footer": {
+    "tagline": "Contagens bonitas para os momentos que importam.",
+    "privacy": "Privacidade",
+    "support": "Suporte",
+    "rights": "Todos os direitos reservados."
+  },
+  "stores": {
+    "apple": {
+      "line1": "Transferir na",
+      "line2": "App Store"
+    },
+    "google": {
+      "line1": "Disponível no",
+      "line2": "Google Play"
+    }
+  }
+}

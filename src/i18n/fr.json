@@ -1,0 +1,94 @@
+{
+  "common": {
+    "download": "Télécharger",
+    "language": "Langue"
+  },
+  "meta": {
+    "title": "Soono — De jolis comptes à rebours pour iOS, Android et Apple Watch",
+    "description": "Soono vous aide à compter les jours, heures et minutes qui vous séparent des moments qui comptent. Widgets, Live Activities et Apple Watch."
+  },
+  "nav": {
+    "features": "Fonctionnalités",
+    "gallery": "Galerie",
+    "video": "Vidéo",
+    "faq": "FAQ",
+    "support": "Support"
+  },
+  "hero": {
+    "eyebrow": "De jolis comptes à rebours",
+    "titleA": "Des comptes à rebours",
+    "titleAccent": "élégants",
+    "titleB": "pour ce qui compte.",
+    "subtitle": "Soono vous accompagne jusqu'à ce voyage, anniversaire ou échéance. Avec widgets, Live Activities et Apple Watch."
+  },
+  "features": {
+    "title": "Conçue pour les moments importants",
+    "subtitle": "Tout ce dont vous avez besoin pour garder en vue ce qui arrive.",
+    "items": {
+      "countdowns": {
+        "title": "Comptes à rebours personnalisables",
+        "body": "Couleurs, emojis et dates précises. Chaque countdown à votre style."
+      },
+      "widgets": {
+        "title": "Widgets & Live Activities",
+        "body": "Sur l'écran d'accueil, de verrouillage et la Dynamic Island."
+      },
+      "watch": {
+        "title": "Apple Watch & complications",
+        "body": "Voyez les jours restants depuis votre poignet, en un coup d'œil."
+      },
+      "pro": {
+        "title": "Soono Pro",
+        "body": "Palettes exclusives, comptes à rebours illimités et thèmes premium."
+      }
+    }
+  },
+  "gallery": {
+    "title": "Voici Soono",
+    "subtitle": "Captures réelles de l'app sur iOS et Android.",
+    "ios": "iOS",
+    "android": "Android"
+  },
+  "video": {
+    "title": "L'app en mouvement",
+    "subtitle": "Un aperçu rapide de l'expérience Soono."
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "items": [
+      {
+        "q": "Soono est-il gratuit ?",
+        "a": "Oui. Vous pouvez créer des comptes à rebours gratuitement. Soono Pro débloque palettes, thèmes et options avancées."
+      },
+      {
+        "q": "Sur quelles plateformes ?",
+        "a": "iOS et iPadOS, Apple Watch et Android. Widgets bientôt sur toutes les plateformes."
+      },
+      {
+        "q": "Mes données sont-elles en sécurité ?",
+        "a": "Oui. Vos countdowns sont stockés localement et, en option, synchronisés avec iCloud sur iOS."
+      }
+    ]
+  },
+  "support": {
+    "title": "Besoin d'aide ?",
+    "body": "Écrivez-nous et nous vous répondrons dès que possible.",
+    "cta": "Envoyer un email"
+  },
+  "footer": {
+    "tagline": "De jolis comptes à rebours pour les moments qui comptent.",
+    "privacy": "Confidentialité",
+    "support": "Support",
+    "rights": "Tous droits réservés."
+  },
+  "stores": {
+    "apple": {
+      "line1": "Télécharger dans l'",
+      "line2": "App Store"
+    },
+    "google": {
+      "line1": "Disponible sur",
+      "line2": "Google Play"
+    }
+  }
+}
