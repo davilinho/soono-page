@@ -1,15 +1,57 @@
 ---
 import BaseLayout from "~/layouts/BaseLayout.astro";
-import Header from "~/components/Header.astro";
-import Footer from "~/components/Footer.astro";
-import PageContent from "~/components/PageContent.astro";
 import { getTranslation, DEFAULT_LOCALE } from "~/i18n";
 
 const locale = DEFAULT_LOCALE;
 const t = getTranslation(locale);
 ---
-<BaseLayout title={t.meta.title} description={t.meta.description} lang={locale}>
-  <Header locale={locale} />
-  <PageContent locale={locale} />
-  <Footer locale={locale} />
+
+<BaseLayout
+  title="dmartintech"
+  description="Bienvenido a dmartintech - Proyectos web innovadores"
+  lang={locale}
+  ogImage="og/og-default.png"
+>
+  <div class="min-h-screen flex flex-col items-center justify-center bg-gradient-to-b from-blue-50 to-white dark:from-slate-900 dark:to-slate-800">
+    <div class="max-w-2xl mx-auto px-4 py-12 text-center">
+      <h1 class="text-5xl font-bold mb-4 text-gray-900 dark:text-white">
+        dmartintech
+      </h1>
+      
+      <p class="text-xl text-gray-600 dark:text-gray-300 mb-8">
+        Proyectos web innovadores
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+        <!-- Soono Card -->
+        <a 
+          href="/soono" 
+          class="p-8 rounded-lg border-2 border-blue-200 dark:border-blue-800 hover:border-blue-500 dark:hover:border-blue-400 transition-all hover:shadow-lg"
+        >
+          <div class="text-4xl mb-4">⏳</div>
+          <h2 class="text-2xl font-bold mb-2 text-gray-900 dark:text-white">
+            Soono
+          </h2>
+          <p class="text-gray-600 dark:text-gray-300">
+            Cuenta atrás elegantes y personalizables para iOS
+          </p>
+        </a>
+
+        <!-- Más proyectos (placeholder) -->
+        <div class="p-8 rounded-lg border-2 border-gray-200 dark:border-gray-700 opacity-50">
+          <div class="text-4xl mb-4">🚀</div>
+          <h2 class="text-2xl font-bold mb-2 text-gray-900 dark:text-white">
+            Próximamente
+          </h2>
+          <p class="text-gray-600 dark:text-gray-300">
+            Más proyectos en camino...
+          </p>
+        </div>
+      </div>
+
+      <div class="text-sm text-gray-500 dark:text-gray-400">
+        <p>&copy; 2024 dmartintech. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </div>
 </BaseLayout>

@@ -3,8 +3,8 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 
-const SITE = 'https://davilinho.github.io';
-const BASE = '/soono-page';
+const SITE = 'https://www.dmartintech.com';
+const BASE = '/';
 
 const LOCALES = ['es', 'en', 'ca', 'it', 'pt-PT', 'fr', 'de'];
 
