@@ -48,6 +48,12 @@ export function getTranslation(locale: Locale): Translation {
 }
 
 /**
+ * Base path under which the Soono micro-site is served (the rest of the
+ * domain is reserved for the dmartintech landing and other future projects).
+ */
+export const SOONO_BASE = "/soono";
+
+/**
  * Returns the URL prefix for a given locale. The default locale has no prefix.
  */
 export function localePrefix(locale: Locale): string {
@@ -55,13 +61,12 @@ export function localePrefix(locale: Locale): string {
 }
 
 /**
- * Builds an absolute path for a given locale + path, honoring Astro's base URL.
+ * Builds an absolute path for a given locale + path under the Soono sub-site.
  */
 export function localizedHref(locale: Locale, path = "/"): string {
-  const base = import.meta.env.BASE_URL.replace(/\/$/, "");
   const prefix = localePrefix(locale);
   const cleanPath = path.startsWith("/") ? path : `/${path}`;
-  const final = `${base}${prefix}${cleanPath}`.replace(/\/+$/, "");
+  const final = `${SOONO_BASE}${prefix}${cleanPath}`.replace(/\/+$/, "");
   return final === "" ? "/" : final;
 }
 
@@ -70,8 +75,9 @@ export function localizedHref(locale: Locale, path = "/"): string {
  * locale segment is present.
  */
 export function detectLocale(pathname: string): Locale {
-  const base = import.meta.env.BASE_URL.replace(/\/$/, "");
-  const stripped = pathname.startsWith(base) ? pathname.slice(base.length) : pathname;
+  const stripped = pathname.startsWith(SOONO_BASE)
+    ? pathname.slice(SOONO_BASE.length)
+    : pathname;
   const segments = stripped.split("/").filter(Boolean);
   const first = segments[0];
   if (first && (LOCALES as readonly string[]).includes(first)) {

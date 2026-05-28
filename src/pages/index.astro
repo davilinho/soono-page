@@ -1,57 +1,62 @@
 ---
-import BaseLayout from "~/layouts/BaseLayout.astro";
-import { getTranslation, DEFAULT_LOCALE } from "~/i18n";
+import "~/styles/global.css";
 
-const locale = DEFAULT_LOCALE;
-const t = getTranslation(locale);
+const title = "dmartintech";
+const description = "Proyectos web innovadores de David Martín";
 ---
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#5F27CD" />
+    <meta name="color-scheme" content="light dark" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href="https://www.dmartintech.com/" />
+    <link rel="icon" type="image/png" href="/assets/logo/soono-icon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <div class="min-h-screen flex flex-col items-center justify-center bg-gradient-to-b from-blue-50 to-white dark:from-slate-900 dark:to-slate-800">
+      <div class="max-w-2xl mx-auto px-4 py-12 text-center">
+        <h1 class="text-5xl font-bold mb-4 text-gray-900 dark:text-white">
+          dmartintech
+        </h1>
 
-<BaseLayout
-  title="dmartintech"
-  description="Bienvenido a dmartintech - Proyectos web innovadores"
-  lang={locale}
-  ogImage="og/og-default.png"
->
-  <div class="min-h-screen flex flex-col items-center justify-center bg-gradient-to-b from-blue-50 to-white dark:from-slate-900 dark:to-slate-800">
-    <div class="max-w-2xl mx-auto px-4 py-12 text-center">
-      <h1 class="text-5xl font-bold mb-4 text-gray-900 dark:text-white">
-        dmartintech
-      </h1>
-      
-      <p class="text-xl text-gray-600 dark:text-gray-300 mb-8">
-        Proyectos web innovadores
-      </p>
+        <p class="text-xl text-gray-600 dark:text-gray-300 mb-8">
+          Proyectos web innovadores
+        </p>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
-        <!-- Soono Card -->
-        <a 
-          href="/soono" 
-          class="p-8 rounded-lg border-2 border-blue-200 dark:border-blue-800 hover:border-blue-500 dark:hover:border-blue-400 transition-all hover:shadow-lg"
-        >
-          <div class="text-4xl mb-4">⏳</div>
-          <h2 class="text-2xl font-bold mb-2 text-gray-900 dark:text-white">
-            Soono
-          </h2>
-          <p class="text-gray-600 dark:text-gray-300">
-            Cuenta atrás elegantes y personalizables para iOS
-          </p>
-        </a>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+          <a
+            href="/soono/"
+            class="p-8 rounded-lg border-2 border-blue-200 dark:border-blue-800 hover:border-blue-500 dark:hover:border-blue-400 transition-all hover:shadow-lg"
+          >
+            <div class="text-4xl mb-4">⏳</div>
+            <h2 class="text-2xl font-bold mb-2 text-gray-900 dark:text-white">
+              Soono
+            </h2>
+            <p class="text-gray-600 dark:text-gray-300">
+              Cuenta atrás elegantes y personalizables para iOS
+            </p>
+          </a>
 
-        <!-- Más proyectos (placeholder) -->
-        <div class="p-8 rounded-lg border-2 border-gray-200 dark:border-gray-700 opacity-50">
-          <div class="text-4xl mb-4">🚀</div>
-          <h2 class="text-2xl font-bold mb-2 text-gray-900 dark:text-white">
-            Próximamente
-          </h2>
-          <p class="text-gray-600 dark:text-gray-300">
-            Más proyectos en camino...
-          </p>
+          <div class="p-8 rounded-lg border-2 border-gray-200 dark:border-gray-700 opacity-50">
+            <div class="text-4xl mb-4">🚀</div>
+            <h2 class="text-2xl font-bold mb-2 text-gray-900 dark:text-white">
+              Próximamente
+            </h2>
+            <p class="text-gray-600 dark:text-gray-300">
+              Más proyectos en camino...
+            </p>
+          </div>
+        </div>
+
+        <div class="text-sm text-gray-500 dark:text-gray-400">
+          <p>&copy; {new Date().getFullYear()} dmartintech. Todos los derechos reservados.</p>
         </div>
       </div>
-
-      <div class="text-sm text-gray-500 dark:text-gray-400">
-        <p>&copy; 2024 dmartintech. Todos los derechos reservados.</p>
-      </div>
     </div>
-  </div>
-</BaseLayout>
+  </body>
+</html>
